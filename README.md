@@ -6,18 +6,17 @@ The goal of this project is to practice CSS grid layouts, responsive design, and
 
 ✨ Features
 
-🎨 8x8 chessboard with alternating black and white squares
-♟ All pieces (32 total) in their official starting positions
-📱 Responsive layout (fits both desktop & mobile screens)
-🔑 No JavaScript – only pure HTML and CSS
-🧑‍💻 Beginner-friendly & great for portfolio projects
+-🎨 8x8 chessboard with alternating black and white squares
+-♟ All pieces (32 total) in their official starting positions
+-📱 Responsive layout (fits both desktop & mobile screens)
+-🔑 No JavaScript – only pure HTML and CSS
+-🧑‍💻 Beginner-friendly & great for portfolio projects
 
 🛠 Technologies Used
 
-HTML5
-CSS3 (Flexbox & Grid)
+-HTML5
+-CSS3 (Flexbox & Grid)
 
 
 🚀 Live Demo
-
-👉 View on GitHub Pages
+👉 https://deshanimaulik3088.github.io/chess-board/
